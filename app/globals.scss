@@ -76,10 +76,10 @@ html,body{max-width:100%;overflow-x:clip}
   .nav-links a:after{display:none}
   .nav-links .nav-index{display:inline-flex;align-self:flex-start;margin-top:.75rem;padding:.65rem .8rem;min-height:2.75rem}
   .cinematic-hero{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:max(47.5rem,100svh);padding:7.5rem var(--page-gutter) max(5.25rem,calc(env(safe-area-inset-bottom,0px) + 4.25rem))}
-  .cinematic-hero .hero-copy{position:relative;z-index:3;width:100%;max-width:42rem;margin:0;text-align:center;align-self:center}
+  .cinematic-hero .hero-copy{position:relative;z-index:3;width:100%;max-width:42rem;margin:0;text-align:center;align-self:center;container-type:inline-size}
   .cinematic-hero .hero-kicker{text-align:center;font-size:clamp(.48rem,1.2vw,.62rem);letter-spacing:.15em;margin-bottom:1rem}
-  .cinematic-name{font-size:clamp(2.4rem,10.5vw,4.8rem);line-height:.86;text-align:center;letter-spacing:-.075em}
-  .cinematic-name span,.cinematic-name em{white-space:normal}
+  .cinematic-hero .hero-copy .cinematic-name{width:100%;max-width:100%;font-size:clamp(1.75rem,8.5cqw,2.4rem);line-height:.86;text-align:center;letter-spacing:-.075em}
+  .cinematic-name span,.cinematic-name em{white-space:nowrap}
   .cinematic-bio{width:min(100%,34rem);margin:1rem auto 0;font-size:clamp(.68rem,1.7vw,.8rem);line-height:1.5}
   .portrait-scene{top:calc(5.5rem + env(safe-area-inset-top,0px));left:50%;right:auto;width:min(90vw,31rem);height:min(49svh,29rem);transform:translate3d(calc(-50% + var(--portrait-x,0px)),var(--portrait-y,0px),0)}
   .portrait-image{object-position:center top}
@@ -145,7 +145,7 @@ html,body{max-width:100%;overflow-x:clip}
   :root{--page-gutter:1.25rem;--section-space:4.25rem}
   .cinematic-hero{min-height:max(47.5rem,100svh)}
   .cinematic-hero .hero-copy{max-width:24rem}
-  .cinematic-name{font-size:clamp(2.35rem,10vw,2.8rem)}
+  .cinematic-hero .hero-copy .cinematic-name{font-size:clamp(1.75rem,8.5cqw,2.4rem);letter-spacing:-.07em}
   .portrait-scene{top:calc(6rem + env(safe-area-inset-top,0px));height:min(46svh,24rem);width:min(92vw,27rem)}
   .hero-meta{font-size:.4rem;letter-spacing:.06em}
   .intro-layout h2,.skills-heading h2,.work-intro h2,.data-heading h2,.recognition-head h2{font-size:clamp(3.6rem,12.5vw,4.7rem)}
@@ -161,7 +161,7 @@ html,body{max-width:100%;overflow-x:clip}
 @media (max-width:360px){
   :root{--page-gutter:1rem;--section-space:3.75rem}
   .cinematic-hero{padding-inline:1rem}
-  .cinematic-name{font-size:2.2rem;letter-spacing:-.07em}
+  .cinematic-hero .hero-copy .cinematic-name{font-size:clamp(1.65rem,8.5cqw,1.9rem);letter-spacing:-.065em}
   .cinematic-bio{font-size:.65rem}
   .hero-meta{font-size:.36rem}
   .how-grid{column-gap:.75rem}
@@ -269,3 +269,4 @@ html,body{max-width:100%;overflow-x:clip}
 .motion-off .scroll-cue-icon:before{display:none}
 @media(max-width:800px){.portrait-scene{transform:translate3d(-50%,0,0)!important}.portrait-ripple{mix-blend-mode:normal}.scroll-cue{gap:.35rem}.scroll-cue-icon{width:1.65rem;height:1.65rem}}
 @media(prefers-reduced-motion:reduce){.scroll-cue-icon,.scroll-cue-icon:before{transition:none!important;animation:none!important}}
+
